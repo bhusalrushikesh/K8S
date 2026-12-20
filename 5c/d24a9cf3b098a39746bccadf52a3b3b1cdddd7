@@ -1,0 +1,28 @@
+Day0-Deployments/pod.yml
+  h_0aa16d444dccf7 1-12
+Day0-Deployments/replicaset.yml
+  h_0aa16d444dccf7 1-22
+Day1-Service/ClusterIP.yml
+  h_0aa16d444dccf7 1-33
+Day1-Service/LoadBalancer.yml
+  h_0aa16d444dccf7 1-34
+Day1-Service/NodePort.yml
+  h_0aa16d444dccf7 1-34
+Day2-HPA/HPA.yml
+  h_0aa16d444dccf7 1-19
+Day2-HPA/LoadBalancer.yml
+  h_0aa16d444dccf7 1-37
+Day2-HPA/new.yml
+  h_0aa16d444dccf7 1-435
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5cd24a9cf3b098a39746bccadf52a3b3b1cdddd7",
+  "prompts": {},
+  "humans": {
+    "h_0aa16d444dccf7": {
+      "author": "rbhusal <rbhusal@cogitate.com>"
+    }
+  }
+}
