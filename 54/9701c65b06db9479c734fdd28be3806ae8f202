@@ -1,0 +1,16 @@
+Day4-ArgoCD/deploy.yml
+  h_0aa16d444dccf7 1-23
+Day4-ArgoCD/svc.yml
+  h_0aa16d444dccf7 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "549701c65b06db9479c734fdd28be3806ae8f202",
+  "prompts": {},
+  "humans": {
+    "h_0aa16d444dccf7": {
+      "author": "rbhusal <rbhusal@cogitate.com>"
+    }
+  }
+}
